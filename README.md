@@ -62,9 +62,10 @@ Then open `http://localhost:8000/` for the student and parent side, and
 
 ## Pricing
 
-**20,000 EGP** for one teacher or centre: student, parent and teacher logins, lessons with videos,
+**10,000 EGP** for one teacher or centre: student, parent and teacher logins, lessons with videos,
 tests marked instantly, results per student, your own content loaded in and a handover session.
 The clean source template is sold separately for $19 ($49 with setup help).
+
 
 ## Licence
 
