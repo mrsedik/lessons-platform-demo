@@ -60,6 +60,12 @@ python3 -m http.server 8000
 Then open `http://localhost:8000/` for the student and parent side, and
 `http://localhost:8000/admin.html` for the teacher dashboard.
 
+## Pricing
+
+**20,000 EGP** for one teacher or centre: student, parent and teacher logins, lessons with videos,
+tests marked instantly, results per student, your own content loaded in and a handover session.
+The clean source template is sold separately for $19 ($49 with setup help).
+
 ## Licence
 
 Published as a portfolio demo. Not licensed for resale or redistribution.
